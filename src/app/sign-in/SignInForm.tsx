@@ -72,7 +72,7 @@ export function SignInForm({
 
   return (
     <AuthShell
-      title="Sign in to AgentSDR"
+      title="Sign in to APEX Outbound AI"
       footer={
         signupAvailable ? (
           <>

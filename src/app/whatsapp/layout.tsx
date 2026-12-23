@@ -5,8 +5,8 @@ import { docsPageUrl } from "@/lib/support";
 /** WhatsApp message campaigns share the padded, scrolling surface of the calling pages. */
 export const metadata: Metadata = {
   title: {
-    default: "WhatsApp · AgentSDR",
-    template: "%s · WhatsApp · AgentSDR",
+    default: "WhatsApp · APEX Outbound AI",
+    template: "%s · WhatsApp · APEX Outbound AI",
   },
   description: "Message leads over WhatsApp and follow up",
 };

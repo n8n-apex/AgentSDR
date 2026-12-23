@@ -3,8 +3,8 @@ import { SettingsShell } from "@/components/settings/SettingsShell";
 
 export const metadata: Metadata = {
   title: {
-    default: "Settings · AgentSDR",
-    template: "%s · Settings · AgentSDR",
+    default: "Settings · APEX Outbound AI",
+    template: "%s · Settings · APEX Outbound AI",
   },
 };
 

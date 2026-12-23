@@ -7,8 +7,8 @@ import { RequiresPlatform } from "@/components/settings/RequiresPlatform";
  */
 export const metadata: Metadata = {
   title: {
-    default: "LinkedIn · AgentSDR",
-    template: "%s · LinkedIn · AgentSDR",
+    default: "LinkedIn · APEX Outbound AI",
+    template: "%s · LinkedIn · APEX Outbound AI",
   },
   description: "LinkedIn outreach automation",
 };
