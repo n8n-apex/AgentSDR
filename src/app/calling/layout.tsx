@@ -11,8 +11,8 @@ import type { Metadata } from "next";
  */
 export const metadata: Metadata = {
   title: {
-    default: "WhatsApp Calling · APEX Outbound AI",
-    template: "%s · WhatsApp Calling · APEX Outbound AI",
+    default: "WhatsApp Calling · apexSDR",
+    template: "%s · WhatsApp Calling · apexSDR",
   },
   description: "Call leads over WhatsApp and follow up",
 };

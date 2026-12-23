@@ -48,7 +48,7 @@ export function Logo({
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <AppIcon small className={iconClassName} walk={walk} walkOn={walkOn} />
-      <span className={cn(brandDisplayClass, "leading-none tracking-[-0.025em]", textClassName)}>APEX Outbound AI</span>
+      <span className={cn(brandDisplayClass, "leading-none tracking-[-0.025em]", textClassName)}>apexSDR</span>
     </span>
   );
 }
